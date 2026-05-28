@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grupo C - ClickCopa</title>
+    <link rel="stylesheet" href="/estilo/style.css" />
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div class="nav-fake">
+        <div class="nav-logo">
+            <a href="/index.html">COPA<div class="d-inline text-white">2026</div></a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="/index.html">Home</a></li>
+            <li><a href="/pages/copa.html">Copas</a></li>
+            <li><a href="/index.html#grupos" class="ativo">Grupos</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+    </div>
+
+    <!-- HEADER -->
+    <div class="secao">
+        <div class="secao-titulo">
+            <div class="badge">ANÁLISE COMPLETA</div>
+            <div class="h1">GRUPO <div class="text-dourado d-inline">C</div>
+            </div>
+            <div class="divisor"></div>
+            <p class="mt-2">Mergulhe na história e nos detalhes de cada nação que busca a glória mundial.</p>
+        </div>
+
+        <!-- SELETOR DE PAÍS -->
+        <div class="abas-container">
+            <button class="btn-aba ativa" onclick="mudarAba(event, 'pais1')">Brasil</button>
+            <button class="btn-aba" onclick="mudarAba(event, 'pais2')">Marrocos</button>
+            <button class="btn-aba" onclick="mudarAba(event, 'pais3')">Haiti</button>
+            <button class="btn-aba" onclick="mudarAba(event, 'pais4')">Escócia</button>
+        </div>
+
+        <!-- ================= BRASIL ================= -->
+        <div id="pais1" class="pais-secao" style="display: block;">
+
+            <!-- 1. O PAÍS (INTRODUÇÃO) -->
+            <div class="bloco-texto">
+                <div class="texto-longo">
+                    <div class="h2">Brasil: HISTÓRIA E TRADIÇÃO</div>
+                    <p>O Brasil é o maior país da América do Sul e o quinto maior do mundo em área e população. Sua
+                        história é marcada pela colonização portuguesa, pela abolição da escravatura, pela proclamação
+                        da República e por um rico processo de formação cultural. O país é conhecido mundialmente por
+                        sua diversidade natural, com a Floresta Amazônica, e por sua cultura vibrante, que inclui o
+                        samba, o carnaval e o futebol. No futebol, o Brasil é a seleção mais vitoriosa da história das
+                        Copas do Mundo, com os cinco títulos. A tradição do futebol brasileiro é inigualável, com um
+                        estilo de jogo que valoriza a técnica, a criatividade e a alegria. A seleção brasileira é sempre
+                        vista como uma das favoritas em qualquer competição que disputa, e a Copa de 2026 não será
+                        diferente, com a busca pelo hexacampeonato.</p>
+                </div>
+                <div class="container-imagem">
+                    <img src="../assets/paises/brasil.avif" class="imagem-destaque" alt="O País">
+                </div>
+            </div>
+
+            <!-- 2. CULTURA -->
+            <div class="bloco-texto">
+                <div class="container-imagem">
+                    <img src="../assets/cultura/cultura brasil.avif" class="imagem-destaque" alt="Cultura">
+                </div>
+                <div class="texto-longo">
+                    <div class="h2">CULTURA E IDENTIDADE</div>
+                    <p>A identidade brasileira é um mosaico de influências indígenas, africanas e europeias, resultando
+                        em uma cultura rica e multifacetada. A língua portuguesa é universal no país, mas a diversidade
+                        linguística indígena ainda é presente em algumas regiões. A música, a dança, a culinária e as
+                        festas populares são expressões marcantes dessa identidade. O sincretismo religioso, a paixão
+                        pelo futebol, a hospitalidade e a capacidade de adaptação são características frequentemente
+                        associadas ao povo brasileiro. Cidades como Rio de Janeiro, com suas praias e o Cristo Redentor,
+                        e Salvador, com sua herança africana, são símbolos dessa riqueza cultural.</p>
+                </div>
+            </div>
+
+            <!-- 3. GASTRONOMIA -->
+            <div class="bloco-texto">
+                <div class="texto-longo">
+                    <div class="h2">SABORES LOCAIS</div>
+                    <p>A gastronomia brasileira é tão diversa quanto sua cultura, com pratos que variam de região para
+                        região. A feijoada, com feijão preto, carnes salgadas e acompanhamentos, é um dos pratos mais
+                        emblemáticos. Outros destaques incluem o churrasco (especialmente no Sul), o acarajé (na Bahia),
+                        o pão de queijo (em Minas Gerais) e a moqueca (no Nordeste e Sudeste). Frutas tropicais como
+                        açaí, cupuaçu e maracujá, além de bebidas como a caipirinha, completam a experiência
+                        gastronômica. A culinária brasileira é um convite a uma viagem de sabores intensos e variados.
+                    </p>
+                </div>
+                <div class="container-imagem">
+                    <img src="../assets/comidas/comida brasil.avif" class="imagem-destaque" alt="Gastronomia">
+                </div>
+            </div>
+
+            <!-- 4. PONTOS TURÍSTICOS -->
+            <div class="bloco-texto">
+                <div class="container-imagem">
+                    <img src="../assets/turismo/turismo brasil.avif" class="imagem-destaque" alt="Turismo">
+                </div>
+                <div class="texto-longo">
+                    <div class="h2">PONTOS TURÍSTICOS</div>
+                    <p>O Brasil oferece uma vasta gama de atrações turísticas, desde belezas naturais até centros
+                        urbanos vibrantes. Entre os principais pontos estão o Cristo Redentor e o Pão de Açúcar no Rio
+                        de Janeiro, as Cataratas do Iguaçu (na fronteira com a Argentina), a Floresta Amazônica, as
+                        praias do Nordeste (como Fernando de Noronha e Jericoacoara) e as cidades históricas de Minas
+                        Gerais (Ouro Preto, Tiradentes). O país também é famoso pelo carnaval, especialmente no Rio de
+                        Janeiro e em Salvador, que atraem milhões de turistas todos os anos. A Embratur, órgão oficial
+                        de turismo, promove o Brasil como um destino de experiências únicas e inesquecíveis.</p>
+                </div>
+            </div>
+
+            <!-- 5. JOGADORES -->
+            <div class="h2 text-center mt-3">CONVOCADOS EM DESTAQUE</div>
+            <div class="flex-center mt-2">
+                <div class="area-scroll">
+
+                    <!-- JOGADOR 1 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/neymar brasil.webp" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Neymar Jr.</div>
+                            <p>Atacante / ponta / Al-Hilal / É o principal nome do futebol brasileiro na atualidade. Sua
+                                habilidade, criatividade e capacidade de decidir jogos são cruciais para a seleção.</p>
+                        </div>
+                    </div>
+
+                    <!-- JOGADOR 2 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/vini brasil.png" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Vinícius Júnior</div>
+                            <p>Atacante / ponta / Real Madrid / Um dos jogadores mais promissores do mundo, com
+                                velocidade, drible e faro de gol. Sua ascensão no Real Madrid o torna uma peça
+                                fundamental no ataque brasileiro.</p>
+                        </div>
+                    </div>
+
+                    <!-- JOGADOR 3 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/rodrygo brasil.png" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Rodrygo</div>
+                            <p>Atacante / ponta / Real Madrid / Outro jovem talento do Real Madrid, com versatilidade
+                                para atuar em diversas posições do ataque. Sua capacidade de finalização e passes
+                                decisivos são importantes.</p>
+                        </div>
+                    </div>
+
+                    <!-- JOGADOR 4 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/alisson brasil.webp" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Alisson Becker</div>
+                            <p>Goleiro / Liverpool / Considerado um dos melhores goleiros do mundo, com segurança,
+                                reflexos e boa saída de bola. Sua experiência e liderança são essenciais para a defesa.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- JOGADOR 5 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/marquinhos brasil.jpg" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Marquinhos</div>
+                            <p>Zagueiro / Paris Saint-Germain / Capitão e líder da defesa brasileira. Sua experiência em
+                                alto nível e capacidade de organização defensiva são vitais para a solidez da equipe.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+        <div id="pais2" class="pais-secao" style="display: none;">
+
+            <!-- 1. O PAÍS (INTRODUÇÃO) -->
+            <div class="bloco-texto">
+                <div class="texto-longo">
+                    <div class="h2">Marrocos: HISTÓRIA E TRADIÇÃO</div>
+                    <p>Marrocos é um país montanhoso no noroeste da África, com uma rica história que remonta a povos
+                        indígenas berberes e à influência árabe e islâmica. O país foi um protetorado francês e
+                        espanhol, mas recuperou sua independência em 1956. É a única monarquia do Norte da África e
+                        mantém muitas de suas tradições antigas, apesar da modernização. No futebol, Marrocos fez
+                        história na Copa do Mundo de 2022 ao se tornar a primeira seleção africana a chegar às
+                        semifinais do torneio. Essa campanha histórica elevou o status do futebol marroquino e gerou
+                        grande expectativa para a Copa de 2026, onde buscarão consolidar seu lugar entre as grandes
+                        forças do futebol mundial.</p>
+                </div>
+                <div class="container-imagem">
+                    <img src="../assets/paises/marrocos.avif" class="imagem-destaque" alt="O País">
+                </div>
+            </div>
+
+            <!-- 2. CULTURA -->
+            <div class="bloco-texto">
+                <div class="container-imagem">
+                    <img src="../assets/cultura/marrocos culture.avif" class="imagem-destaque" alt="Cultura">
+                </div>
+                <div class="texto-longo">
+                    <div class="h2">CULTURA E IDENTIDADE</div>
+                    <p>A cultura marroquina é uma fusão de influências berberes, árabes, africanas e europeias. A
+                        religião islâmica desempenha um papel central na vida e nos costumes do país. A arquitetura, a
+                        música, a culinária e os mercados (souks) são expressões vibrantes dessa identidade. Cidades
+                        como Marrakech, Fès e Casablanca são centros culturais importantes, com medinas históricas,
+                        palácios e mesquitas. A hospitalidade marroquina, o artesanato tradicional e a arte da
+                        negociação nos souks são elementos marcantes da cultura local.</p>
+                </div>
+            </div>
+
+            <!-- 3. GASTRONOMIA -->
+            <div class="bloco-texto">
+                <div class="texto-longo">
+                    <div class="h2">SABORES LOCAIS</div>
+                    <p>A gastronomia marroquina é famosa por seus sabores exóticos e aromáticos, com o uso de
+                        especiarias, ervas frescas e azeite. O tajine, um ensopado cozido lentamente em um recipiente de
+                        cerâmica com o mesmo nome, é um prato icônico. O cuscuz, servido com vegetais e carne, é outro
+                        alimento básico. Outros pratos populares incluem a harira (sopa de lentilha), a pastilla (torta
+                        folhada salgada) e doces como os chebakia. O chá de menta, servido em rituais de hospitalidade,
+                        é uma bebida fundamental na cultura marroquina.</p>
+                </div>
+                <div class="container-imagem">
+                    <img src="../assets/comidas/comida marrocos.avif" class="imagem-destaque" alt="Gastronomia">
+                </div>
+            </div>
+
+            <!-- 4. PONTOS TURÍSTICOS -->
+            <div class="bloco-texto">
+                <div class="container-imagem">
+                    <img src="../assets/turismo/turismo marrocos.avif" class="imagem-destaque" alt="Turismo">
+                </div>
+                <div class="texto-longo">
+                    <div class="h2">PONTOS TURÍSTICOS</div>
+                    <p>Marrocos atrai turistas com suas cidades imperiais, paisagens desérticas e montanhas. Entre os
+                        principais pontos turísticos estão a Praça Jemaa el-Fna em Marrakech, as cidades de Fès (com sua
+                        antiga medina), Chefchaouen (a cidade azul), Casablanca (com a Mesquita Hassan II) e as dunas do
+                        Deserto do Saara. O país oferece uma experiência autêntica, com mercados vibrantes, arquitetura
+                        histórica, paisagens deslumbrantes e a oportunidade de explorar a cultura berbere. O órgão
+                        oficial Visit Morocco promove o país como um destino de aventura e imersão cultural.</p>
+                </div>
+            </div>
+
+            <!-- 5. JOGADORES -->
+            <div class="h2 text-center mt-3">CONVOCADOS EM DESTAQUE</div>
+            <div class="flex-center mt-2">
+                <div class="area-scroll">
+
+                    <!-- JOGADOR 1 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/achraf marrocos.jpg" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Achraf Hakimi</div>
+                            <p>Lateral-direito / Paris Saint-Germain / Um dos melhores laterais do mundo, com
+                                velocidade, técnica e capacidade ofensiva. É fundamental para a construção de jogadas e
+                                para a defesa marroquina.</p>
+                        </div>
+                    </div>
+
+                    <!-- JOGADOR 2 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/sofyan marrocos.jpg" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Sofyan Amrabat</div>
+                            <p>Meio-campista / Manchester United / Volante com grande poder de marcação e distribuição
+                                de jogo. Sua presença no meio-campo é vital para equilibrar a equipe e proteger a
+                                defesa.</p>
+                        </div>
+                    </div>
+
+                    <!-- JOGADOR 3 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/yassine marrocos.png" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Yassine Bounou</div>
+                            <p>Goleiro / Al-Hilal / Goleiro experiente e com grandes atuações, especialmente na Copa de
+                                2022. Sua segurança e reflexos são um pilar para a seleção marroquina.</p>
+                        </div>
+                    </div>
+
+                    <!-- JOGADOR 4 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/brahim marrocos.webp" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Brahim Díaz</div>
+                            <p>Meio-campista / atacante / Real Madrid / Jogador talentoso e criativo, com capacidade de
+                                drible e passes decisivos. Sua chegada à seleção marroquina adiciona qualidade técnica e
+                                ofensiva.</p>
+                        </div>
+                    </div>
+
+                    <!-- JOGADOR 5 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/nayef marrocos.webp" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Nayef Aguerd</div>
+                            <p>Zagueiro / West Ham United / Zagueiro forte fisicamente e com boa leitura de jogo. É um
+                                dos líderes da defesa marroquina e importante nas bolas aéreas.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- ================= HAITI ================= -->
+        <div id="pais3" class="pais-secao" style="display: none;">
+
+            <!-- 1. O PAÍS (INTRODUÇÃO) -->
+            <div class="bloco-texto">
+                <div class="texto-longo">
+                    <div class="h2">Haiti: HISTÓRIA E TRADIÇÃO</div>
+                    <p>O Haiti ocupa o terço ocidental da ilha de Hispaniola, no Mar do Caribe. Sua história é marcada
+                        por ser a primeira nação independente da América Latina e a única nação do mundo a surgir de uma
+                        revolta de escravos bem-sucedida, conquistando a independência da França em 1804. Apesar dessa
+                        conquista histórica, o país enfrentou e ainda enfrenta desafios econômicos, políticos e sociais,
+                        além de desastres naturais. No futebol, a participação do Haiti na Copa de 2026 marca um retorno
+                        significativo após um longo período (a última participação foi em 1974). A seleção haitiana é um
+                        símbolo de resiliência e esperança para o povo, e sua presença no Mundial é um motivo de orgulho
+                        nacional.</p>
+                </div>
+                <div class="container-imagem">
+                    <img src="../assets/paises/haiti.avif" class="imagem-destaque" alt="O País">
+                </div>
+            </div>
+
+            <!-- 2. CULTURA -->
+            <div class="bloco-texto">
+                <div class="container-imagem">
+                    <img src="../assets/cultura/haiti cultura.avif" class="imagem-destaque" alt="Cultura">
+                </div>
+                <div class="texto-longo">
+                    <div class="h2">CULTURA E IDENTIDADE</div>
+                    <p>A cultura haitiana é profundamente enraizada em suas origens africanas, com forte influência
+                        francesa e indígena. A língua oficial é o crioulo haitiano, além do francês. O Vodu é uma
+                        religião e sistema de crenças importante, que mistura elements africanos e católicos, e é uma
+                        parte integral da identidade cultural do país. A música, a dança, a arte e a culinária são
+                        expressões vibrantes da cultura haitiana, que reflete a força e a criatividade de seu povo
+                        diante das adversidades. A solidariedade comunitária e a valorização da história de luta pela
+                        liberdade são pilares da identidade haitiana.</p>
+                </div>
+            </div>
+
+            <!-- 3. GASTRONOMIA -->
+            <div class="bloco-texto">
+                <div class="texto-longo">
+                    <div class="h2">SABORES LOCAIS</div>
+                    <p>A gastronomia haitiana é uma mistura de influências africanas, francesas, espanholas e taínas. O
+                        griot (carne de porco frita) é um prato nacional popular, geralmente servido com diri ak pwa
+                        (arroz e feijão) e banan peze (banana-da-terra frita). Outros pratos incluem o tassot (carne de
+                        cabra seca e frita) e o soup joumou (sopa de abóbora), tradicionalmente consumida no Dia da
+                        Independência. Frutas tropicais, frutos do mar e especiarias são amplamente utilizados. A
+                        culinária haitiana é saborosa e reflete a riqueza cultural do país, com pratos que contam
+                        histórias e celebram a herança ancestral.</p>
+                </div>
+                <div class="container-imagem">
+                    <img src="../assets/comidas/haiti comidas.png" class="imagem-destaque" alt="Gastronomia">
+                </div>
+            </div>
+
+            <!-- 4. PONTOS TURÍSTICOS -->
+            <div class="bloco-texto">
+                <div class="container-imagem">
+                    <img src="../assets/turismo/haiti turismo.jpg" class="imagem-destaque" alt="Turismo">
+                </div>
+                <div class="texto-longo">
+                    <div class="h2">PONTOS TURÍSTICOS</div>
+                    <p>O Haiti possui belezas naturais e locais históricos de grande importância. Entre os pontos
+                        turísticos estão a Cidadela Laferrière, uma imponente fortaleza no topo de uma montanha, e o
+                        Palácio Sans-Souci, ambos Patrimônios Mundiais da UNESCO. As praias de Labadee e Jacmel também
+                        são atrações, com suas águas cristalinas e cultura local. O país oferece uma experiência
+                        turística única, com a oportunidade de explorar a história da primeira república negra
+                        independente, a arte vibrante e as paisagens caribenhas. O Haiti Tourism promove o país como um
+                        destino de cultura, história e aventura.</p>
+                </div>
+            </div>
+
+            <!-- 5. JOGADORES -->
+            <div class="h2 text-center mt-3">CONVOCADOS EM DESTAQUE</div>
+            <div class="flex-center mt-2">
+                <div class="area-scroll">
+
+                    <!-- JOGADOR 1 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/johny haiti.jpg" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Johny Placide</div>
+                            <p>Goleiro / SC Bastia / Capitão e goleiro experiente, fundamental para a segurança
+                                defensiva da equipe. Sua liderança e boas defesas são cruciais em jogos difíceis.</p>
+                        </div>
+                    </div>
+
+                    <!-- JOGADOR 2 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/ricardo haiti.png" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Ricardo Adé</div>
+                            <p>Zagueiro / LDU Quito / Defensor sólido e com boa capacidade de marcação. Sua presença na
+                                zaga é importante para dar consistência à defesa haitiana.</p>
+                        </div>
+                    </div>
+
+                    <!-- JOGADOR 3 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/carlens haiti.jpg" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Carlens Arcus</div>
+                            <p>Lateral-direito / Vitesse / Lateral com boa capacidade ofensiva e defensiva. Sua energia
+                                e cruzamentos podem ser valiosos para o ataque do Haiti.</p>
+                        </div>
+                    </div>
+
+                    <!-- JOGADOR 4 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/duckens haiti.jpg" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Duckens Nazon</div>
+                            <p>Atacante / Kayserispor / Um dos principais artilheiros da seleção, com faro de gol e
+                                experiência em ligas europeias. É a referência ofensiva do Haiti.</p>
+                        </div>
+                    </div>
+
+                    <!-- JOGADOR 5 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/Frantzdy haiti.jpg" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Frantzdy Pierrot</div>
+                            <p>Atacante / Maccabi Haifa / Atacante forte fisicamente e com boa presença de área.
+                                Complementa Nazon no ataque e é uma ameaça nas bolas aéreas.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- ================= ESCÓCIA ================= -->
+        <div id="pais4" class="pais-secao" style="display: none;">
+
+            <!-- 1. O PAÍS (INTRODUÇÃO) -->
+            <div class="bloco-texto">
+                <div class="texto-longo">
+                    <div class="h2">Escócia: HISTÓRIA E TRADIÇÃO</div>
+                    <p>A Escócia é a parte mais setentrional do Reino Unido, ocupando cerca de um terço da ilha da
+                        Grã-Bretanha. Sua história é rica em lendas, batalhas e uma luta contínua para manter sua
+                        identidade distinta, apesar da união com a Inglaterra em 1707. O país é conhecido por seus
+                        castelos, lagos (lochs), montanhas e uma cultura vibrante que inclui o kilt, a gaita de fole e o
+                        uísque escocês. No futebol, a Escócia tem uma torcida apaixonada e uma longa tradição no
+                        esporte. A participação na Copa de 2026 marca um retorno ao cenário mundial após um período de
+                        ausência (a última participação foi em 1998). A seleção escocesa é conhecida por sua garra e
+                        espírito de luta, características que refletem a identidade nacional.</p>
+                </div>
+                <div class="container-imagem">
+                    <img src="../assets/paises/escocia.avif" class="imagem-destaque" alt="O País">
+                </div>
+            </div>
+
+            <!-- 2. CULTURA -->
+            <div class="bloco-texto">
+                <div class="container-imagem">
+                    <img src="../assets/cultura/escocia cultura.avif" class="imagem-destaque" alt="Cultura">
+                </div>
+                <div class="texto-longo">
+                    <div class="h2">CULTURA E IDENTIDADE</div>
+                    <p>A cultura escocesa é marcada por sua herança celta, pela língua gaélica (embora o inglês seja
+                        predominante) e por um forte senso de identidade nacional. A literatura, a música folclórica, as
+                        danças tradicionais e os festivais (como o Highland Games) são expressões importantes dessa
+                        cultura. Cidades como Edimburgo, a capital, com seu castelo icônico, e Glasgow, um centro
+                        cultural e industrial, são exemplos da riqueza e diversidade da Escócia. O orgulho de suas
+                        tradições, a hospitalidade e o senso de comunidade são valores importantes para os escoceses.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 3. GASTRONOMIA -->
+            <div class="bloco-texto">
+                <div class="texto-longo">
+                    <div class="h2">SABORES LOCAIS</div>
+                    <p>A gastronomia escocesa é robusta e reconfortante, com pratos que refletem o clima e os produtos
+                        locais. O haggis, um prato feito com miúdos de ovelha, aveia e especiarias, é o prato nacional e
+                        um símbolo da culinária escocesa. Outros pratos incluem o fish and chips, o scotch broth (sopa
+                        de carneiro e vegetais) e o shortbread (biscoito amanteigado). O uísque escocês (scotch whisky)
+                        é uma bebida mundialmente famosa e uma parte essencial da cultura do país. A culinária escocesa
+                        é uma celebração de ingredientes frescos e sabores tradicionais, que aquecem o corpo e a alma.
+                    </p>
+                </div>
+                <div class="container-imagem">
+                    <img src="../assets/comidas/escocia comida.avif" class="imagem-destaque" alt="Gastronomia">
+                </div>
+            </div>
+
+            <!-- 4. PONTOS TURÍSTICOS -->
+            <div class="bloco-texto">
+                <div class="container-imagem">
+                    <img src="../assets/turismo/escocia turismo.avif" class="imagem-destaque" alt="Turismo">
+                </div>
+                <div class="texto-longo">
+                    <div class="h2">PONTOS TURÍSTICOS</div>
+                    <p>A Escócia é um destino turístico popular, com paisagens deslumbrantes e uma rica história. Entre
+                        os principais pontos turísticos estão o Castelo de Edimburgo, o Lago Ness (famoso pelo monstro
+                        Nessie), as Terras Altas (Highlands), a Ilha de Skye e a cidade de Glasgow. O país oferece uma
+                        variedade de experiências, desde a exploração de castelos medievais e ruínas antigas até trilhas
+                        em montanhas e passeios por cidades vibrantes. O órgão oficial Visit Scotland promove o país
+                        como um destino de aventura, história e cultura.</p>
+                </div>
+            </div>
+
+            <!-- 5. JOGADORES -->
+            <div class="h2 text-center mt-3">CONVOCADOS EM DESTAQUE</div>
+            <div class="flex-center mt-2">
+                <div class="area-scroll">
+
+                    <!-- JOGADOR 1 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/andy escocia.png" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Andrew Robertson</div>
+                            <p>Lateral-esquerdo / Liverpool / Capitão da seleção e um dos melhores laterais do mundo.
+                                Sua energia, cruzamentos precisos e liderança são cruciais para a Escócia.</p>
+                        </div>
+                    </div>
+
+                    <!-- JOGADOR 2 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/scott escocia.png" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Scott McTominay</div>
+                            <p>Meio-campista / Manchester United / Volante com grande capacidade de marcação e chegada
+                                ao ataque. Seus gols e presença física são importantes para o meio-campo escocês.</p>
+                        </div>
+                    </div>
+
+                    <!-- JOGADOR 3 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/john escocia.webp" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">John McGinn</div>
+                            <p>Meio-campista / Aston Villa / Meio-campista versátil e com boa visão de jogo. Sua
+                                experiência e capacidade de criar jogadas são valiosas para a equipe.</p>
+                        </div>
+                    </div>
+
+                    <!-- JOGADOR 4 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/billy escocia.jpg" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Billy Gilmour</div>
+                            <p>Meio-campista / Brighton &amp; Hove Albion / Jovem talento com excelente técnica e visão
+                                de jogo. Sua capacidade de ditar o ritmo do meio-campo é promissora para o futuro da
+                                seleção.</p>
+                        </div>
+                    </div>
+
+                    <!-- JOGADOR 5 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/che escocia.jpg" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Che Adams</div>
+                            <p>Atacante / Southampton / Atacante com boa movimentação e faro de gol. Sua presença no
+                                ataque é importante para finalizar as jogadas e pressionar a defesa adversária.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer-fake">
+        <p>Desenvolvido para
+        <div class="d-inline text-dourado">Desenvolvimento WEB I</div> &mdash; 2026</p>
+    </div>
+
+     <script src="../js/grupoC.js"></script>
+</body>
+
+</html>

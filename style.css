@@ -1,0 +1,256 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;600;700&display=swap');
+
+:root {
+  --azul:    #0a1628;
+  --azul2:   #112240;
+  --dourado: #c9a84c;
+  --dourado2:#f0d080;
+  --branco:  #f0f4ff;
+  --cinza:   #8899aa;
+  --radius:  10px;
+  --trans:   0.3s ease;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Barlow', sans-serif;
+  background: var(--azul);
+  color: var(--branco);
+  min-height: 100vh;
+}
+
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; display: block; }
+
+
+.h1, .h2, .h3 { font-family: 'Bebas Neue', sans-serif; letter-spacing: 2px; display: block; }
+.h1 { font-size: clamp(2.5rem, 6vw, 5rem); line-height: 1; }
+.h2 { font-size: clamp(1.8rem, 4vw, 3rem); color: var(--dourado); }
+.h3 { font-size: 1.4rem; color: var(--dourado); }
+p  { line-height: 1.7; color: var(--cinza); }
+
+
+.d-inline { display: inline !important; }
+
+.nav-fake {
+  position: fixed; top: 0; width: 100%; z-index: 100;
+  background: rgba(10,22,40,0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(201,168,76,0.25);
+  padding: 0 5%;
+  display: flex; align-items: center; justify-content: space-between;
+  height: 64px;
+}
+.nav-logo { font-family: 'Bebas Neue', sans-serif; font-size: 1.5rem; color: var(--dourado); letter-spacing: 3px; }
+.nav-links { display: flex; gap: 2rem; list-style: none; }
+.nav-links a { font-size: 0.85rem; font-weight: 600; text-transform: uppercase; color: var(--cinza); }
+.nav-links a:hover, .nav-links a.ativo { color: var(--dourado); }
+
+
+.btn { display: inline-block; padding: 12px 28px; border-radius: var(--radius); font-weight: 700; cursor: pointer; border: none; text-transform: uppercase; transition: all var(--trans); }
+.btn-primary { background: var(--dourado); color: var(--azul); }
+.btn-outline { background: transparent; border: 2px solid var(--dourado); color: var(--dourado); }
+
+
+.card { background: var(--azul2); border: 1px solid rgba(201,168,76,0.15); border-radius: var(--radius); overflow: hidden; transition: all var(--trans); }
+.card:hover { transform: translateY(-6px); border-color: var(--dourado); }
+
+
+.secao { padding: 100px 5%; max-width: 1200px; margin: 0 auto; display: block; }
+.secao-titulo { text-align: center; margin-bottom: 60px; }
+.divisor { width: 60px; height: 3px; background: var(--dourado); margin: 16px auto 0; }
+
+.badge { display: inline-block; background: rgba(201,168,76,0.15); color: var(--dourado); border: 1px solid rgba(201,168,76,0.3); padding: 4px 12px; border-radius: 20px; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; }
+
+.footer-fake { border-top: 1px solid rgba(201,168,76,0.15); text-align: center; padding: 30px 5%; color: var(--cinza); font-size: 0.85rem; }
+
+.text-dourado { color: var(--dourado); }
+.text-white { color: var(--branco); }
+.text-center { text-align: center; }
+.mt-2 { margin-top: 16px; }
+.mt-3 { margin-top: 32px; }
+
+
+.bloco-texto {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  margin-bottom: 80px;
+}
+
+.texto-longo {
+  flex: 1.2;
+}
+
+.container-imagem {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.imagem-destaque {
+  width: 100%;
+  max-width: 550px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  border: 1px solid rgba(201, 168, 76, 0.3);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+}
+
+
+.painel-dados {
+  background: var(--azul2);
+  display: flex;
+  justify-content: space-around;
+  padding: 25px;
+  border-radius: var(--radius);
+  border: 1px solid rgba(201, 168, 76, 0.2);
+  margin-bottom: 50px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.dado-item { text-align: center; }
+.dado-label { font-size: 0.8rem; color: var(--dourado); text-transform: uppercase; font-weight: bold; }
+.dado-valor { font-size: 1.2rem; font-weight: 600; margin-top: 5px; }
+
+.grid-geral {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+
+.parallax {
+  height: 500px;
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.area-scroll {
+  background: rgba(17, 34, 64, 0.9);
+  border: 1px solid var(--dourado);
+  border-radius: var(--radius);
+  height: 450px;
+  overflow-y: scroll;
+  padding: 30px;
+  width: 90%;
+  max-width: 1050px;
+}
+
+.area-scroll::-webkit-scrollbar { width: 6px; }
+.area-scroll::-webkit-scrollbar-thumb { background: var(--dourado); border-radius: 10px; }
+
+.flex-center { display: flex; flex-direction: column; align-items: center; text-align: center; }
+
+/* ── css mascotes ── */
+.item-lista-mascote {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 0;
+  border-bottom: 1px solid rgba(201,168,76,0.1);
+  text-align: left;
+}
+
+.mascote-thumb {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  background: rgba(255,255,255,0.05);
+  border-radius: 10px;
+}
+
+.mascote-info {
+  flex: 1;
+}
+
+
+.revelar {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease-out;
+}
+
+.revelar.ativo {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+.progresso-container {
+  position: fixed;
+  top: 64px;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  z-index: 1000;
+}
+
+.barra-progresso {
+  height: 100%;
+  background: var(--dourado);
+  width: 0%;
+}
+
+
+#btnTopo {
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: none;
+  background: var(--dourado);
+  color: var(--azul);
+  font-weight: bold;
+}
+
+/* página dos grupos */
+.abas-container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.btn-aba {
+  padding: 12px 25px;
+  background: var(--azul2);
+  border: 1px solid rgba(201,168,76,0.3);
+  color: var(--branco);
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-family: 'Bebas Neue', sans-serif;
+  letter-spacing: 1px;
+  transition: var(--trans);
+}
+
+.btn-aba:hover, .btn-aba.ativa {
+  background: var(--dourado);
+  color: var(--azul);
+  border-color: var(--dourado);
+}
+
+.pais-secao {
+  display: none;
+}
+
+.pais-secao.visivel {
+  display: block;
+  animation: fadeUp 0.5s ease forwards;
+}
+
+.foto-turismo {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  border: 1px solid rgba(201,168,76,0.3);
+}

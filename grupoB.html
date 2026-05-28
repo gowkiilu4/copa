@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grupo B - ClickCopa</title>
+    <link rel="stylesheet" href="/estilo/style.css" />
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div class="nav-fake">
+        <div class="nav-logo">
+            <a href="/index.html">COPA<div class="d-inline text-white">2026</div></a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="/index.html">Home</a></li>
+            <li><a href="/pages/copa.html">Copas</a></li>
+            <li><a href="/index.html#grupos" class="ativo">Grupos</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+    </div>
+
+    <!-- HEADER -->
+    <div class="secao">
+        <div class="secao-titulo">
+            <div class="badge">ANÁLISE COMPLETA</div>
+            <div class="h1">GRUPO <div class="text-dourado d-inline">B</div>
+            </div>
+            <div class="divisor"></div>
+            <p class="mt-2">Mergulhe na história e nos detalhes de cada nação que busca a glória mundial.</p>
+        </div>
+
+        <!-- SELETOR DE PAÍS -->
+        <div class="abas-container">
+            <button class="btn-aba ativa" onclick="mudarAba(event, 'pais1')">Canadá</button>
+            <button class="btn-aba" onclick="mudarAba(event, 'pais2')">Bósnia</button>
+            <button class="btn-aba" onclick="mudarAba(event, 'pais3')">Catar</button>
+            <button class="btn-aba" onclick="mudarAba(event, 'pais4')">Suíça</button>
+        </div>
+
+
+        <div id="pais1" class="pais-secao" style="display: block;">
+
+            <!-- 1. O PAÍS (INTRODUÇÃO) -->
+            <div class="bloco-texto">
+                <div class="texto-longo">
+                    <div class="h2">Canadá: HISTÓRIA E TRADIÇÃO</div>
+                    <p>O Canadá vem crescendo cada vez mais no cenário do futebol mundial e vive um dos momentos mais importantes da sua história esportiva. O país voltou a disputar uma Copa do Mundo em 2022 após décadas de ausência e será um dos anfitriões da Copa de 2026, mostrando a evolução do futebol canadense nos últimos anos.Com investimentos no esporte e uma nova geração de talentos, o Canadá busca se consolidar entre as principais seleções da América do Norte.</p>
+                </div>
+                <div class="container-imagem">
+                    <img src="../assets/paises/canada.avif" class="imagem-destaque" alt="O País">
+                </div>
+            </div>
+
+            <!-- 2. CULTURA -->
+            <div class="bloco-texto">
+                <div class="container-imagem">
+                    <img src="../assets/cultura/cultura canada.avif" class="imagem-destaque" alt="Cultura">
+                </div>
+                <div class="texto-longo">
+                    <div class="h2">CULTURA E IDENTIDADE</div>
+                    <p>O Canadá possui algumas das paisagens naturais mais impressionantes do mundo, além de cidades modernas e multiculturais. Entre os destinos mais famosos estão as Cataratas do Niágara, conhecidas mundialmente pela grandiosidade e beleza natural, e o Parque Nacional Banff, famoso pelas montanhas, lagos cristalinos e atividades ao ar livre.
+
+Cidades como Toronto, Vancouver e Montreal também se destacam pela arquitetura moderna, diversidade cultural e forte presença turística, tornando o Canadá um dos destinos mais visitados da América do Norte.</p>
+                </div>
+            </div>
+
+            <!-- 3. GASTRONOMIA (A SEÇÃO NOVA) -->
+            <div class="bloco-texto">
+                <div class="texto-longo">
+                    <div class="h2">SABORES LOCAIS</div>
+                    <p>A culinária do Canadá é bastante diversificada, refletindo a mistura cultural presente no país. Entre os pratos mais conhecidos está o poutine, preparado com batata frita, queijo e molho especial, considerado um dos maiores símbolos da gastronomia canadense. Outro destaque tradicional é o maple syrup, utilizado em panquecas, sobremesas e diferentes receitas típicas.
+
+Além disso, a culinária canadense também valoriza frutos do mar, carnes e pratos regionais adaptados ao clima frio do país, oferecendo uma experiência gastronômica variada para turistas e visitantes.</p>
+                </div>
+                <div class="container-imagem">
+                    <img src="../assets/comidas/comida canada.avif" class="imagem-destaque" alt="Gastronomia">
+                </div>
+            </div>
+
+            <!-- 4. PONTOS TURÍSTICOS -->
+            <div class="bloco-texto">
+                <div class="container-imagem">
+                    <img src="../assets/turismo/turismo canada.avif" class="imagem-destaque" alt="Turismo">
+                </div>
+                <div class="texto-longo">
+                    <div class="h2">PONTOS TURÍSTICOS</div>
+                    <p>O Canadá possui algumas das paisagens naturais mais impressionantes do mundo, além de cidades modernas e multiculturais. Entre os destinos mais famosos estão as Cataratas do Niágara, conhecidas mundialmente pela grandiosidade e beleza natural, e o Parque Nacional Banff, famoso pelas montanhas, lagos cristalinos e atividades ao ar livre.
+
+Cidades como Toronto, Vancouver e Montreal também se destacam pela arquitetura moderna, diversidade cultural e forte presença turística, tornando o Canadá um dos destinos mais visitados da América do Norte.</p>
+                </div>
+            </div>
+
+            <!-- 5. JOGADORES (AREA SCROLL) -->
+            <div class="h2 text-center mt-3">CONVOCADOS EM DESTAQUE</div>
+            <div class="flex-center mt-2">
+                <div class="area-scroll">
+
+                    <!-- JOGADOR 1 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/alphonso canada.jpg" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Alphonso Davies </div>
+                            <p> Lateral-esquerdo / Bayern Munich / É o jogador canadense de maior projeção internacional. Sua velocidade, força física e capacidade ofensiva fazem dele uma peça decisiva tanto na defesa quanto no ataque. </p>
+                        </div>
+                    </div>
+
+                    <!-- JOGADOR 2 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/jonathan canada.png" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Jonathan David </div>
+                            <p> Atacante / Juventus / É uma das principais referências ofensivas do Canadá. Tem faro de gol, movimentação inteligente e experiência em alto nível no futebol europeu.</p>
+                        </div>
+                    </div>
+
+                    <!-- JOGADOR 3 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/stephen canada.png" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3"> Stephen Eustáquio </div>
+                            <p> Meio-campista / LAFC, emprestado pelo FC Porto / Organiza o meio-campo, ajuda na marcação e na saída de bola. É importante para equilibrar a equipe e controlar o ritmo das partidas. </p>
+                        </div>
+                    </div>
+
+                    <!-- JOGADOR 3 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/tajon canada.png" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Tajon Buchanan </div>
+                            <p> Meio-campista / ponta / Villarreal / É um jogador rápido, driblador e capaz de atuar pelos lados do campo. Ajuda o Canadá a atacar com profundidade e intensidade. </p>
+                        </div>
+                    </div>
+                    <!-- JOGADOR 3 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/cyle canada.jpg" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3"> Cyle Larin </div>
+                            <p> Atacante / Southampton, emprestado ao RCD Mallorca / É um atacante experiente e forte dentro da área. Sua presença física e capacidade de finalização podem ser importantes em jogos equilibrados.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+
+        <div id="pais2" class="pais-secao" style="display: none;">
+            <div class="bloco-texto">
+                <div class="texto-longo">
+                    <div class="h2">Bósnia: HISTÓRIA E TRADIÇÃO</div>
+                    <p>A Bósnia e Herzegovina fica na região dos Bálcãs, no sudeste da Europa, e sua história foi marcada por diferentes influências culturais, religiosas e políticas. O território passou pelo domínio otomano, pela administração austro-húngara e pela integração à antiga Iugoslávia. Após a dissolução iugoslava, o país declarou independência no início da década de 1990, mas enfrentou uma guerra devastadora até os Acordos de Dayton, em 1995. Essa trajetória histórica fez da Bósnia e Herzegovina um país de forte memória coletiva e grande diversidade interna. No futebol, a seleção é conhecida como uma equipe de muita paixão, com torcedores intensos e jogadores que representam o orgulho nacional. A participação em 2026 será apenas a segunda Copa do Mundo da seleção, depois da estreia em 2014.
+
+</p>
+                </div>
+                <div class="container-imagem">
+                    <img src="../assets/paises/bosnia.avif" class="imagem-destaque" alt="O País">
+                </div>
+            </div>
+
+            <!-- 2. CULTURA -->
+            <div class="bloco-texto">
+                <div class="container-imagem">
+                    <img src="../assets/cultura/cultura bosnia.avif " class="imagem-destaque" alt="Cultura">
+                </div>
+                <div class="texto-longo">
+                    <div class="h2">CULTURA E IDENTIDADE</div>
+                    <p>A cultura bósnia é marcada pelo encontro entre Oriente e Ocidente. A Britannica destaca a presença de três grandes tradições religiosas no país: islamismo, cristianismo ortodoxo e catolicismo romano, associadas historicamente a bosníacos, sérvios e croatas.
+ Essa diversidade aparece na arquitetura, na música, nas celebrações, na culinária e no modo de vida das cidades.
+
+Sarajevo, a capital, é um símbolo dessa mistura cultural. Mesquitas, igrejas, sinagogas, mercados otomanos e construções austro-húngaras convivem no mesmo espaço urbano. A identidade bósnia é, portanto, profundamente ligada à resistência, à convivência entre culturas e à preservação da memória histórica.
+
+ 
+                    </p>
+                </div>
+            </div>
+
+            <!-- 3. GASTRONOMIA (A SEÇÃO NOVA) -->
+            <div class="bloco-texto">
+                <div class="texto-longo">
+                    <div class="h2">SABORES LOCAIS</div>
+                    <p>A gastronomia da Bósnia e Herzegovina é rica, caseira e muito influenciada pelas tradições balcânicas e otomanas. Um dos pratos mais conhecidos é o ćevapi, feito com pequenos rolos de carne grelhada servidos geralmente com pão, cebola e acompanhamentos. Outro prato importante é o burek, massa folhada recheada, tradicionalmente com carne, mas também encontrada com queijo, espinafre ou batata.
+
+Também se destacam pratos como begova čorba, uma sopa tradicional, e doces como baklava, que revela a influência otomana. O café bósnio é outro elemento cultural importante, pois não é apenas uma bebida, mas um momento de conversa, hospitalidade e convivência.
+
+</p>
+                </div>
+                <div class="container-imagem">
+                    <img src="../assets/comidas/bosnia comida.avif" class="imagem-destaque" alt="Gastronomia">
+                </div>
+            </div>
+
+            <!-- 4. PONTOS TURÍSTICOS -->
+            <div class="bloco-texto">
+                <div class="container-imagem">
+                    <img src="../assets/turismo/turismo bosnia.jpg" class="imagem-destaque" alt="Turismo">
+                </div>
+                <div class="texto-longo">
+                    <div class="h2">PONTOS TURÍSTICOS</div>
+                    <p>A Bósnia e Herzegovina tem grande potencial turístico por suas paisagens, cidades históricas e rios. Entre os lugares mais famosos estão Sarajevo, com seu centro histórico e mistura arquitetônica; Mostar, conhecida pela ponte Stari Most; Blagaj, com o mosteiro junto ao rio Buna; e as cachoeiras de Kravica.
+
+O país também atrai visitantes interessados em história, natureza e turismo cultural. Montanhas, rios e vilas antigas fazem parte de um cenário que mistura beleza natural e memória histórica, tornando a Bósnia um destino especial no sudeste europeu.
+
+</p>
+                </div>
+            </div>
+
+            <!-- 5. JOGADORES (AREA SCROLL) -->
+            <div class="h2 text-center mt-3">CONVOCADOS EM DESTAQUE</div>
+            <div class="flex-center mt-2">
+                <div class="area-scroll">
+
+                    <!-- JOGADOR 1 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/edin bosnia.jpg" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Edin Džeko</div>
+                            <p> Atacante / Schalke 04 / É o capitão e maior nome histórico da seleção. A Olympics.com o destaca como grande referência e artilheiro recordista do país; mesmo aos 40 anos, segue decisivo e experiente.</p>
+                        </div>
+                    </div>
+
+                    <!-- JOGADOR 2 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/ermedin bosnia.webp" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Ermedin Demirović </div>
+                            <p> Atacante / VfB Stuttgart / É uma das principais opções ofensivas da equipe. Tem força, mobilidade e experiência no futebol alemão, ajudando a dividir a responsabilidade de gols com Džeko.</p>
+                        </div>
+                    </div>
+
+                    <!-- JOGADOR 3 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/esmir bosnia.jpg" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Esmir Bajraktarević</div>
+                            <p> Ponta / atacante / PSV Eindhoven. / É uma promessa importante da seleção. A Olympics.com destaca que ele marcou o pênalti decisivo na repescagem contra a Itália, o que reforça seu valor emocional e técnico para a equipe.</p>
+                        </div>
+                    </div>
+
+                    <!-- JOGADOR 3 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/sead bosnia.webp" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Sead Kolašinac</div>
+                            <p> Zagueiro / lateral-esquerdo / Atalanta BC / É um defensor experiente, forte fisicamente e acostumado a grandes competições europeias. Sua liderança ajuda a proteger a defesa bósnia.</p>
+                        </div>
+                    </div>
+                    <!-- JOGADOR 3 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/amar bosnia.png" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Amar Dedić </div>
+                            <p> Lateral / defensor / Lateral / defensor /  É um jogador jovem e moderno, importante para dar velocidade pelas laterais e apoiar tanto a marcação quanto a construção ofensiva da equipe.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+
+        <div id="pais3" class="pais-secao" style="display: none;">
+            <div class="bloco-texto">
+                <div class="texto-longo">
+                    <div class="h2"> Catar: HISTÓRIA E TRADIÇÃO</div>
+                    <p>O Catar é um emirado localizado em uma pequena península no Golfo Pérsico.
+ Sua história está ligada à vida no deserto, à pesca, ao comércio marítimo e à extração de pérolas, antes da transformação econômica causada pelo petróleo e pelo gás natural. O país tornou-se independente em 1971 e passou a exercer grande influência regional e internacional, especialmente por sua riqueza energética, sua diplomacia e sua presença na mídia global por meio da Al Jazeera.
+
+
+No futebol, o Catar ficou mundialmente conhecido por sediar a Copa do Mundo de 2022. A participação em 2026 representa uma tentativa de consolidar a seleção em nível internacional. Além disso, o país também foi campeão da Copa da Ásia em anos recentes, fortalecendo sua identidade futebolística no continente asiático.
+
+
+                    </p>
+                </div>
+                <div class="container-imagem">
+                    <img src="../assets/paises/catar.avif" class="imagem-destaque" alt="O País">
+                </div>
+            </div>
+
+            <!-- 2. CULTURA -->
+            <div class="bloco-texto">
+                <div class="container-imagem">
+                    <img src="../assets/cultura/catar culture.jpg" class="imagem-destaque" alt="Cultura">
+                </div>
+                <div class="texto-longo">
+                    <div class="h2">CULTURA E IDENTIDADE</div>
+                    <p>A cultura catariana é fortemente influenciada pela tradição árabe, islâmica e beduína. Segundo a Britannica, as tradições do país se relacionam ao passado nômade, ao artesanato, à falcoaria e a práticas antigas preservadas mesmo em uma sociedade altamente moderna.
+ Doha, a capital, combina arquitetura contemporânea, museus, centros comerciais e espaços que valorizam a cultura local.
+
+A identidade do Catar se apoia no equilíbrio entre modernização e tradição. O país investe em educação, esporte, museus e infraestrutura, mas também preserva costumes como a hospitalidade árabe, o uso de vestimentas tradicionais, a importância da família e a valorização do patrimônio cultural.
+
+
+                    </p>
+                </div>
+            </div>
+
+            <!-- 3. GASTRONOMIA (A SEÇÃO NOVA) -->
+            <div class="bloco-texto">
+                <div class="texto-longo">
+                    <div class="h2">SABORES LOCAIS</div>
+                    <p>A culinária catariana reúne influências árabes, persas, indianas e do Golfo. Um prato muito conhecido é o machboos, preparado com arroz temperado e carne, frango ou peixe. Também são comuns pratos com cordeiro, tâmaras, especiarias, iogurte e frutos do mar, refletindo tanto o ambiente desértico quanto a relação histórica do país com o mar.
+
+Bebidas como o café árabe, geralmente servido com cardamomo, e o chá karak também fazem parte do cotidiano. A comida no Catar valoriza a hospitalidade, e as refeições muitas vezes representam momentos de encontro familiar e social.
+
+</p>
+                </div>
+                <div class="container-imagem">
+                    <img src="../assets/comidas/catar comida.jpg" class="imagem-destaque" alt="Gastronomia">
+                </div>
+            </div>
+
+            <!-- 4. PONTOS TURÍSTICOS -->
+            <div class="bloco-texto">
+                <div class="container-imagem">
+                    <img src="../assets/turismo/catar turismo.jpg" class="imagem-destaque" alt="Turismo">
+                </div>
+                <div class="texto-longo">
+                    <div class="h2">PONTOS TURÍSTICOS</div>
+A página oficial Visit Qatar destaca Doha como centro de eventos, cultura, lazer e experiências turísticas.
+ Entre os principais pontos turísticos estão o Museu de Arte Islâmica, o Souq Waqif, a Corniche de Doha, a região de Katara Cultural Village, a ilha artificial The Pearl-Qatar e o deserto de Khor Al Adaid, conhecido como “mar interior”.
+
+O Catar é um país pequeno, o que facilita o deslocamento entre atrações. O visitante pode conhecer em pouco tempo museus modernos, mercados tradicionais, praias, arquitetura contemporânea e paisagens desérticas.
+
+                    </p>
+                </div>
+            </div>
+
+            <!-- 5. JOGADORES (AREA SCROLL) -->
+            <div class="h2 text-center mt-3">CONVOCADOS EM DESTAQUE</div>
+            <div class="flex-center mt-2">
+                <div class="area-scroll">
+
+                    <!-- JOGADOR 1 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/akram catar.png" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Akram Afif</div>
+                            <p> Atacante / ponta / Al-Sadd SC / É um dos jogadores mais talentosos do Catar. Tem criatividade, drible e capacidade de decidir jogos com assistências e gols.</p>
+                        </div>
+                    </div>
+
+                     <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/almoez catar.png" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Almoez Ali</div>
+                            <p> Atacante / Al-Duhail SC / É uma referência ofensiva da seleção. Sua presença na área e histórico de gols em competições asiáticas fazem dele um nome fundamental.</p>
+                        </div>
+                    </div>
+
+                    <!-- JOGADOR 3 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/meshaal catar.png" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3"> Meshaal Barsham</div>
+                            <p> Goleiro /  Al-Sadd SC  / É importante por sua função de segurança defensiva. Em torneios curtos como a Copa, um goleiro confiável pode mudar o destino de uma equipe.</p>
+                        </div>
+                    </div>
+
+                    <!-- JOGADOR 3 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/hassan catar.png" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Hassan Al-Haydos</div>
+                            <p> Atacante / meia ofensivo / Al-Sadd SC / É  um jogador experiente e símbolo de liderança. Sua vivência internacional ajuda a orientar a equipe em momentos de pressão. </p>
+                        </div>
+                    </div>
+                    <!-- JOGADOR 3 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/boualem catar.png" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3"> Boualem Khoukhi </div>
+                            <p> Defensor / Al-Sadd SC  / É um defensor experiente, com boa leitura de jogo e presença física. Ajuda a organizar a defesa contra adversários fortes do Grupo B  </p>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div id="pais4" class="pais-secao" style="display: none;">
+            <div class="bloco-texto">
+                <div class="texto-longo">
+                    <div class="h2">SUÍÇA : HISTÓRIA E TRADIÇÃO</div>
+                    <p>A Suíça é um país federal localizado no centro da Europa, conhecido por seus Alpes, lagos, cidades históricas e estabilidade política.
+ Sua formação histórica está ligada à aliança de cantões iniciada em 1291, mas o Estado moderno se consolidou em 1848 com uma nova constituição.
+ A tradição suíça valoriza o federalismo, a democracia direta, a neutralidade e a convivência entre diferentes línguas e regiões.
+
+No futebol, a Suíça se tornou uma seleção muito regular. A Olympics.com destaca que o país disputará sua sexta Copa do Mundo consecutiva e que tem sido uma das forças europeias mais consistentes dos últimos anos.
+ Apesar disso, a seleção ainda busca superar uma barreira histórica: voltar a alcançar as quartas de final, fase que não atinge desde 1954.</p>
+                </div>
+                <div class="container-imagem">
+                    <img src="../assets/paises/suica.avif" class="imagem-destaque" alt="O País">
+                </div>
+            </div>
+
+            <!-- 2. CULTURA -->
+            <div class="bloco-texto">
+                <div class="container-imagem">
+                    <img src="../assets/cultura/suica cultura.webp" class="imagem-destaque" alt="Cultura">
+                </div>
+                <div class="texto-longo">
+                    <div class="h2">CULTURA E IDENTIDADE</div>
+                    <p>A identidade suíça é marcada pela diversidade linguística e regional. O país tem quatro línguas nacionais: alemão, francês, italiano e romanche.
+ Essa pluralidade aparece nos costumes, na arquitetura, na comida, nas festas locais e nas diferenças entre cantões. Mesmo com essa diversidade, a Suíça construiu uma imagem de unidade, organização e estabilidade.
+
+Outro aspecto importante é a relação com os Alpes. As montanhas influenciam o turismo, os esportes, a música tradicional, a produção de queijos e a imagem internacional do país. Ao mesmo tempo, cidades como Zurique, Genebra, Berna, Basileia e Lausanne mostram uma Suíça moderna, financeira, cultural e científica.
+
+
+                    </p>
+                </div>
+            </div>
+
+            <!-- 3. GASTRONOMIA (A SEÇÃO NOVA) -->
+            <div class="bloco-texto">
+                <div class="texto-longo">
+                    <div class="h2">SABORES LOCAIS</div>
+                    <p>A culinária suíça é conhecida principalmente pelos queijos, pelo chocolate e por pratos de origem alpina. Entre os pratos tradicionais estão o fondue, feito com queijo derretido; a raclette, também à base de queijo; e o rösti, preparado com batatas. Esses alimentos combinam com o clima frio de várias regiões e com a tradição rural alpina.
+
+A Switzerland Tourism destaca regiões associadas a produtos típicos, como La Gruyère, ligada ao famoso queijo Gruyère, e Appenzell, conhecido pelo queijo Appenzeller.
+ Assim, a comida suíça expressa tanto a tradição camponesa quanto a excelência de produtos reconhecidos internacionalmente.
+
+</p>
+                </div>
+                <div class="container-imagem">
+                    <img src="../assets/comidas/comida suica.avif" class="imagem-destaque" alt="Gastronomia">
+                </div>
+            </div>
+
+            <!-- 4. PONTOS TURÍSTICOS -->
+            <div class="bloco-texto">
+                <div class="container-imagem">
+                    <img src="../assets/turismo/turismo suica.avif" class="imagem-destaque" alt="Turismo">
+                </div>
+                <div class="texto-longo">
+                    <div class="h2">PONTOS TURÍSTICOS</div>
+                    <p>A Suíça é um dos destinos turísticos mais famosos da Europa por suas paisagens alpinas e cidades bem preservadas. A Switzerland Tourism apresenta atrações como Zermatt, Jungfraujoch, Lucerna, Berna, Genebra, Zurique, Lugano, Interlaken, Lavaux e diversas rotas de montanha.
+
+
+O país é ideal para turismo de natureza, esportes de inverno, trilhas, passeios de trem panorâmico e visitas culturais. A mistura entre lagos, montanhas, vilas históricas e centros urbanos modernos torna a Suíça um destino muito variado.
+
+
+                    </p>
+                </div>
+            </div>
+
+            <!-- 5. JOGADORES (AREA SCROLL) -->
+            <div class="h2 text-center mt-3">CONVOCADOS EM DESTAQUE</div>
+            <div class="flex-center mt-2">
+                <div class="area-scroll">
+
+                    <!-- JOGADOR 1 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/granit suica.png" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Granit Xhaka</div>
+                            <p> Meio-campista / Sunderland / É o capitão e o jogador com mais partidas pela seleção suíça. A BBC destaca que ele disputará sua quarta Copa do Mundo, mostrando enorme experiência e liderança. </p>
+                        </div>
+                    </div>
+
+                    <!-- JOGADOR 2 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/gregor suica.jpg" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Gregor Kobel </div>
+                            <p> Goleiro / Borussia Dortmund / É um goleiro de alto nível no futebol europeu. Sua presença é essencial para dar segurança defensiva em jogos contra atacantes fortes. </p>
+                        </div>
+                    </div>
+
+                    <!-- JOGADOR 3 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/manuel suica.webp" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Manuel Akanji</div>
+                            <p> Zagueiro / Internazionale / É um defensor experiente, com passagem por grandes clubes e competições europeias. Ajuda a organizar a defesa suíça com técnica e leitura de jogo. </p>
+                        </div>
+                    </div>
+
+                    <!-- JOGADOR 3 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/breel suica.webp" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3">Breel Embolo</div>
+                            <p> Atacante / Stade Rennais / É uma das principais referências ofensivas da Suíça. A Olympics.com o destaca como um atacante que superou lesões e se tornou importante para o ataque suíço. </p>
+                        </div>
+                    </div>
+                    <!-- JOGADOR 3 -->
+                    <div class="item-lista-mascote">
+                        <img src="../assets/jogadoresgrupos/dan suica.png" class="mascote-thumb">
+                        <div class="mascote-info">
+                            <div class="text-dourado h3"> Dan Ndoye </div>
+                            <p> Atacante / ponta / Nottingham Forest /
+É um jogador rápido e agressivo pelos lados do campo. A Olympics.com o cita como um dos nomes de maior força ofensiva da seleção
+</p>
+
+                        </div>
+                    </div>
+
+
+
+                </div>
+
+                <!-- FOOTER -->
+                <div class="footer-fake">
+                    <p>Desenvolvido para
+                    <div class="d-inline text-dourado">Desenvolvimento WEB I</div> &mdash; 2026</p>
+                </div>
+
+             <script src="../js/grupoB.js"></script>
+              
+
+</body>
+
+</html>

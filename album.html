@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Álbum Copa do Mundo 2026</title>
+  <link rel="stylesheet" href="../estilo/style.css" />
+  <link rel="stylesheet" href="../estilo/album.css" />
+</head>
+<body>
+
+  <div class="nav-fake">
+    <div class="nav-logo"> 
+        <a href="/index.html">Copa<div class="d-inline text-white">2026</div></a>
+    </div>
+    <ul class="nav-links">
+      <li><a href="/index.html" class="ativo">Home</a></li>
+      <li><a href="/pages/copa.html">Copas</a></li>
+      <li><a href="#grupos">Grupos </a></li>
+      <li><a href="/pages/quiz.html">Quiz</a></li>
+    </ul>
+  </div>
+
+ 
+  <ul class="progresso-container">
+    <li class="barra-progresso" id="barraProgresso"></li>
+  </ul>
+
+  <!-- HERO -->
+  <ul class="album-hero">
+    <li class="album-hero-conteudo revelar">
+      <label class="h1">Álbum Digital</label>
+      <label class="h2">Copa do Mundo <label class="text-dourado d-inline">2026</label></label>
+      <label class="album-hero-sub">Grupos A · B · C</label>
+    </li>
+  </ul>
+
+ 
+  <ul class="album-categorias-wrap" id="album">
+
+    <li class="secao-titulo revelar">
+      <label class="h2">Explore o Álbum</label>
+      <ul class="divisor-list"><li class="divisor"></li></ul>
+    </li>
+
+   
+    <li class="abas-container">
+      <button class="btn-aba ativo" onclick="trocarGrupo('A', this)">Grupo A</button>
+      <button class="btn-aba" onclick="trocarGrupo('B', this)">Grupo B</button>
+      <button class="btn-aba" onclick="trocarGrupo('C', this)">Grupo C</button>
+    </li>
+
+   
+    <li class="abas-paises-wrap">
+      <ul class="abas-paises-container" id="paisesContainer"></ul>
+    </li>
+
+    <!-- GRID DE FIGURINHAS -->
+    <li class="album-grid" id="albumGrid"></li>
+
+  </ul>
+
+  
+  <ul class="modal-overlay" id="modalOverlay">
+    <li class="modal-box">
+      <button class="modal-fechar" onclick="fecharModal()">✕</button>
+      <img class="modal-img" id="modalImg" src="" alt="" />
+      <ul class="modal-corpo">
+        <li><label class="modal-numero" id="modalNumero"></label></li>
+        <li><label class="h3" id="modalNome"></label></li>
+        <li><label class="badge" id="modalGrupo"></label></li>
+        <li><label class="modal-desc" id="modalDesc"></label></li>
+        <li class="modal-stats" id="modalStats"></li>
+      </ul>
+    </li>
+  </ul>
+
+  <ul class="footer-fake-list">
+    <li class="footer-fake">Copa do Mundo 2026 · Álbum Digital · Todos os direitos reservados</li>
+  </ul>
+
+  <script src="../js/album.js"></script>
+</body>
+</html>

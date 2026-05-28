@@ -1,0 +1,515 @@
+/* ══════════════════════════════════════════
+   ALBUM.CSS — Copa 2026 · Álbum Digital
+   Compartilhado com o quiz
+   ══════════════════════════════════════════ */
+
+/* ── HERO ── */
+.album-hero {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(ellipse at 20% 50%, rgba(201,168,76,0.08) 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 20%, rgba(10,50,120,0.3) 0%, transparent 50%),
+    var(--azul);
+  text-align: center;
+  padding-top: 64px;
+}
+
+.album-hero-conteudo {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.album-hero-sub {
+  font-size: 1rem;
+  letter-spacing: 6px;
+  color: var(--cinza);
+  text-transform: uppercase;
+  margin-top: 8px;
+}
+
+/* ── WRAP GERAL DO ÁLBUM ── */
+.album-categorias-wrap {
+  list-style: none;
+  padding: 80px 5%;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+/* ── ABAS DE GRUPO ── */
+.abas-grupo-container {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 50px;
+}
+
+.btn-grupo {
+  padding: 8px 20px;
+  background: transparent;
+  border: 1px solid rgba(201,168,76,0.2);
+  color: var(--cinza);
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-family: 'Barlow', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: var(--trans);
+}
+
+.btn-grupo:hover,
+.btn-grupo.ativo {
+  background: rgba(201,168,76,0.1);
+  border-color: var(--dourado);
+  color: var(--dourado);
+}
+
+/* ── GRID DE FIGURINHAS ── */
+.album-grid {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 28px;
+}
+
+
+.figurinha-wrap {
+  list-style: none;
+  height: 340px;
+  perspective: 1000px;
+  cursor: pointer;
+}
+
+.figurinha-inner {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.figurinha-wrap.virada .figurinha-inner {
+  transform: rotateY(180deg);
+}
+
+
+.figurinha-frente,
+.figurinha-verso {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid rgba(201,168,76,0.2);
+  transition: border-color var(--trans);
+}
+
+/* ── FRENTE DA FIGURINHA ── */
+.figurinha-frente {
+  background: var(--azul2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.figurinha-frente img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.85;
+}
+
+.figurinha-frente-info {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(to top, rgba(10,22,40,0.97) 60%, transparent);
+}
+
+.figurinha-numero {
+  font-size: 0.8rem;
+  color: var(--dourado);
+  font-weight: 700;
+  letter-spacing: 2px;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.figurinha-nome {
+  font-size: 1rem;
+  color: var(--branco);
+  font-weight: 600;
+  display: block;
+  line-height: 1.2;
+}
+
+.figurinha-categoria {
+  font-size: 0.78rem;
+  color: var(--cinza);
+  display: block;
+  margin-top: 4px;
+}
+
+/* ── VERSO DA FIGURINHA ── */
+.figurinha-verso {
+  background: var(--azul2);
+  transform: rotateY(180deg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 28px;
+  text-align: center;
+  border-color: rgba(201,168,76,0.4);
+}
+
+.figurinha-verso-desc {
+  font-size: 0.88rem;
+  color: var(--cinza);
+  line-height: 1.6;
+}
+
+.btn-ver-mais {
+  padding: 10px 22px;
+  background: var(--dourado);
+  color: var(--azul);
+  border: none;
+  border-radius: var(--radius);
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: var(--trans);
+}
+
+.btn-ver-mais:hover {
+  background: var(--dourado2);
+}
+
+/* Hover na frente */
+.figurinha-wrap:hover .figurinha-frente {
+  border-color: var(--dourado);
+}
+
+/* ── MODAL ── */
+.modal-overlay {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  position: fixed;
+  inset: 0;
+  background: rgba(5, 12, 25, 0.92);
+  backdrop-filter: blur(8px);
+  z-index: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.modal-overlay.aberto {
+  opacity: 1;
+  pointer-events: all;
+}
+
+.modal-box {
+  list-style: none;
+  background: var(--azul2);
+  border: 1px solid rgba(201,168,76,0.3);
+  border-radius: calc(var(--radius) * 1.5);
+  width: 90%;
+  max-width: 680px;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  transform: translateY(30px) scale(0.97);
+  transition: transform 0.3s ease;
+}
+
+.modal-overlay.aberto .modal-box {
+  transform: translateY(0) scale(1);
+}
+
+.modal-img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+}
+
+.modal-corpo {
+  list-style: none;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.modal-numero {
+  font-size: 0.85rem;
+  color: var(--dourado);
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.modal-desc {
+  font-size: 1rem;
+  color: var(--cinza);
+  line-height: 1.8;
+  display: block;
+  margin-top: 4px;
+}
+
+.modal-stats {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.modal-stat-item {
+  list-style: none;
+  background: rgba(201,168,76,0.08);
+  border: 1px solid rgba(201,168,76,0.2);
+  border-radius: var(--radius);
+  padding: 12px 20px;
+  text-align: center;
+  flex: 1;
+  min-width: 110px;
+}
+
+.modal-stat-label {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--dourado);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+.modal-stat-valor {
+  display: block;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--branco);
+  margin-top: 4px;
+}
+
+.modal-fechar {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: rgba(10,22,40,0.7);
+  border: 1px solid rgba(201,168,76,0.2);
+  color: var(--branco);
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  transition: var(--trans);
+}
+
+.modal-fechar:hover {
+  border-color: var(--dourado);
+  color: var(--dourado);
+}
+
+/* ── SCROLL BAR DO MODAL ── */
+.modal-box::-webkit-scrollbar { width: 4px; }
+.modal-box::-webkit-scrollbar-thumb { background: var(--dourado); border-radius: 10px; }
+
+/* ── FOOTER ── */
+.footer-fake-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* ── DIVISOR COMO LISTA ── */
+.divisor-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+
+/* ── ANIMAÇÃO REVELAR ── */
+.revelar {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease-out;
+}
+
+.revelar.ativo {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── RESPONSIVO ── */
+@media (max-width: 600px) {
+  .album-grid {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  }
+  .figurinha-wrap {
+    height: 280px;
+  }
+}
+
+/* ── ABAS DE PAÍS ── */
+.abas-paises-wrap {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 40px;
+}
+
+.abas-paises-container {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn-pais {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background: var(--azul2);
+  border: 1px solid rgba(201,168,76,0.2);
+  color: var(--cinza);
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-family: 'Barlow', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: var(--trans);
+}
+
+.btn-pais:hover,
+.btn-pais.ativo {
+  background: rgba(201,168,76,0.1);
+  border-color: var(--dourado);
+  color: var(--dourado);
+}
+
+.btn-pais-bandeira {
+  width: 28px;
+  height: 18px;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+/* ── ADICIONAR AO FINAL DO SEU ALBUM.CSS ── */
+
+.quiz-titulo-principal {
+  color: var(--branco);
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.quiz-titulo-secundario {
+  color: var(--branco);
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.quiz-titulo-resultado {
+  color: var(--dourado);
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.tela-quiz-largura {
+  width: 100%;
+}
+
+.resultado-destaque {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.feedback-estilo {
+  color: var(--cinza);
+  font-size: 1rem;
+}
+
+.botoes-quiz-container {
+  display: flex;
+  gap: 16px;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.btn-quiz {
+  flex: 1;
+  padding: 15px;
+  font-family: 'Barlow', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  border: 1px solid rgba(201,168,76,0.2);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: var(--trans);
+}
+
+.btn-verdadeiro {
+  background: rgba(46, 204, 113, 0.1);
+  color: #2ecc71;
+}
+
+.btn-verdadeiro:hover {
+  background: #2ecc71;
+  color: var(--azul);
+}
+
+.btn-falso {
+  background: rgba(231, 76, 60, 0.1);
+  color: #e74c3c;
+}
+
+.btn-falso:hover {
+  background: #e74c3c;
+  color: var(--azul);
+}
+
+.escondido {
+  display: none !important;
+}
+
+/* Garante o reset correto para a tag <p> usada no quiz */
+.modal-desc {
+  margin: 4px 0 0 0;
+}

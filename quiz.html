@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Copa do Mundo 2026</title>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="/estilo/album.css">
+    <link rel="stylesheet" href="/estilo/style.css">
+</head>
+<body>
+ <!-- Navbar -->
+  <div class="nav-fake">
+    <div class="nav-logo"><a href="/index.html">Copa<div class="d-inline text-white">2026</div></a></div>
+    <ul class="nav-links">
+      <li><a href="/index.html">Home</a></li>
+      <li><a href="/pages/copa.html" class="ativo">Copas</a></li>
+      <li><a href="/pages/quiz.html">Quiz</a></li>
+    </ul>
+  </div>
+
+  <div class="album-hero">
+    <div class="album-hero-conteudo">
+      
+      <div id="tela-inicial">
+        <div class="quiz-titulo-principal">QUIZ DA COPA 2026</div>
+        <div class="album-hero-sub">Teste seus conhecimentos</div>
+        
+        <div class="modal-box">
+          <div class="modal-corpo">
+            <p class="modal-desc">Você está pronto para encarar 10 perguntas de Verdadeiro ou Falso sobre a maior Copa do Mundo da história?</p>
+            <button class="btn-ver-mais" onclick="iniciarQuiz()">Começar Desafio</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="tela-quiz" class="escondido tela-quiz-largura">
+        <div class="quiz-titulo-secundario">COPA DO MUNDO 2026</div>
+        <div class="album-hero-sub" id="progresso-txt">Pergunta 1 de 10</div>
+
+        <div class="modal-box">
+          
+          <img id="pergunta-imagem" class="modal-img" src="" alt="Imagem da Pergunta">
+          
+          <div class="modal-corpo">
+            <div class="modal-numero" id="pergunta-categoria">Categoria: Copa 2026</div>
+            <p class="modal-desc" id="pergunta-texto">Texto da pergunta aqui?</p>
+            
+            <div class="botoes-quiz-container">
+              <button class="btn-quiz btn-verdadeiro" onclick="responder(true)">Verdadeiro</button>
+              <button class="btn-quiz btn-falso" onclick="responder(false)">Falso</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="tela-resultado" class="escondido">
+        <div class="quiz-titulo-resultado">FIM DO QUIZ!</div>
+        <div class="album-hero-sub">Sua pontuação final</div>
+
+        <div class="modal-box">
+          <div class="modal-corpo">
+            <p class="modal-desc resultado-destaque" id="resultado-txt">Você acertou 0 de 10 perguntas.</p>
+            <p class="modal-desc feedback-estilo" id="feedback-txt">Bom esforço!</p>
+            <button class="btn-ver-mais" onclick="reiniciarQuiz()">Jogar Novamente</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+ <div class="footer-fake">
+    <p>Álbum Digital &mdash; Todos os direitos reservados à ClickCopa 2026</p>
+  </div>
+
+  <script src="/js/quiz.js"></script>
+</body>
+</html>
